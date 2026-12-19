@@ -112,7 +112,7 @@ section{padding:112px 0}
 .game b{display:block;font:600 28px/1.1 var(--head)}.game span{display:block;color:#d3d7e3;font-size:15px;margin-top:6px}
 .games .more{margin-top:28px;color:var(--mist)}
 
-.price .plans{display:grid;grid-template-columns:repeat(2,minmax(0,300px));gap:20px;margin-top:40px}
+.price .plans{display:grid;grid-template-columns:repeat(3,minmax(0,280px));gap:20px;margin-top:40px}
 .plan{padding:26px 28px;border-radius:16px;background:var(--dusk);box-shadow:inset 0 0 0 1px var(--haze)}
 .plan.best{box-shadow:inset 0 0 0 1.5px var(--flood)}
 .plan h3{margin:0}.plan b{display:block;font:600 56px/1.1 var(--head);margin:8px 0 4px}.plan b small{font:500 20px var(--head);color:var(--mist)}

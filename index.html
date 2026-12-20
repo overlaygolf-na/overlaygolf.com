@@ -12,38 +12,36 @@
 <meta property="og:image" content="https://overlaygolf.com/img/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
-<link rel="preload" href="img/combine.jpg" as="image">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top" id="top"><div class="wrap">
   <a class="brand" href="./"><img src="icon.png" alt="">Overlay Golf</a>
-  <nav><a href="#setup">How it works</a><a href="#games">Games</a><a href="#price">Price</a><a href="#faq">FAQ</a><a class="btn small" href="#price">Free trial</a></nav>
+  <nav><a href="#panel">How it works</a><a href="#games">Games</a><a href="#price">Price</a><a href="#faq">FAQ</a><a class="btn small" href="#price">Free trial</a></nav>
 </div></header>
 
 <main>
-<!-- The range stays still while the panel plays a Combine: scroll position picks how many shots have been hit. -->
+<!-- Scroll position picks how many shots of a Combine the panel has played. -->
 <div class="story" id="story">
   <div class="stage">
     <div class="beats" aria-live="polite">
       <div class="beat on">
-        <h1>Your sim shows the numbers. Overlay Golf keeps score.</h1>
-        <p class="lede">A see-through panel on top of your golf simulator that reads every shot and turns practice into tests and games.</p>
-        <div class="cta"><a class="btn" href="#price">Start your free trial</a><a class="btn line" href="#games">See the games</a></div>
-        <small>For Windows 10 and 11, in yards or metres. Works with Uneekor VIEW today, with more simulators on the way.</small>
+        <h1>I got tired of just hitting balls on my sim, so I built this.</h1>
+        <p>Overlay Golf is a Windows app that sits on top of your golf sim. It reads each shot off the screen and scores it, so you can run a real practice test or play a game with friends.</p>
+        <div class="cta"><a class="btn" href="#price">Try it free for 7 days</a><a href="#games">See the tests and games</a></div>
+        <small><b>Works with Uneekor VIEW today.</b> Other sims aren't supported yet. Windows 10 and 11, yards or metres.</small>
       </div>
       <div class="beat">
-        <h2>It reads every shot by itself</h2>
-        <p class="lede">Carry and offline are read off your sim's screen as soon as the ball lands. No typing and no second screen. A Fix button corrects any misread.</p>
+        <h2>It reads the shot off your screen</h2>
+        <p>Carry and offline come straight from your sim's own numbers once the ball lands, so you don't type anything in. If it reads one wrong, press Fix and correct it.</p>
       </div>
       <div class="beat">
-        <h2>Every shot gets a score</h2>
-        <p class="lede">Each shot is scored 0 to 100 by how close it finishes to the pin. Every target keeps its own average, so you can see where the strokes go.</p>
+        <h2>Each shot gets a score out of 100</h2>
+        <p>The closer it finishes to the pin, the higher the score. Every distance keeps its own average, so you can see which ones cost you.</p>
       </div>
       <div class="beat">
-        <h2>Finish with an estimated handicap</h2>
-        <p class="lede">Sixty shots from 60 to 180 yards plus driver. The bar shows the handicap your score plays to, and the Player Center keeps every test.</p>
-        <div class="cta"><a class="btn" href="#price">Start your free trial</a></div>
+        <h2>A Combine takes 60 shots</h2>
+        <p>They run from 60 to 180 yards, plus driver. At the end you get a score and an estimate of the handicap it plays to. It's saved, so you can try to beat it next time.</p>
       </div>
     </div>
 
@@ -51,12 +49,12 @@
       <div class="ov">
         <div class="bar"><b>Menu</b><b>Move</b><span>Watching your sim for the next shot.</span></div>
         <div class="card0">
-          <div class="hd"><h4>Combine</h4><div class="row"><span id="o-shot">Shot 1 of 60</span><span id="o-proj">Ready</span></div><div class="prog"><i id="o-prog"></i></div></div>
+          <div class="hd"><b>Combine</b><span id="o-shot">Shot 1 of 60</span><div class="prog"><i id="o-prog"></i></div></div>
           <div class="sc">
             <div class="top"><span id="o-sclabel">Projected score</span><span>Est. handicap</span></div>
             <div class="big"><b id="o-score">–</b><strong id="o-hcp">–</strong></div>
             <div class="hbar"><i id="o-fill"></i><u id="o-mark"></u></div>
-            <div class="ticks"><span style="left:2%">HCP</span><span style="left:39%">36</span><span style="left:51%">18</span><span style="left:59%">12</span><span style="left:70%">5</span><span style="left:79%">0</span><span style="left:88%">+5</span><span style="left:94%">Pro</span></div>
+            <div class="ticks"><span style="left:0">HCP</span><span style="left:39%">36</span><span style="left:51%">18</span><span style="left:59%">12</span><span style="left:70%">5</span><span style="left:79%">0</span><span style="left:88%">+5</span><span style="left:94%">Pro</span></div>
             <div class="note" id="o-note"></div>
           </div>
           <div class="aim"><div class="t" id="o-ball">Ball 1 of 3</div><div class="n" id="o-target">60<small>yds</small></div><p id="o-ctx">Scored on feet from the pin</p></div>
@@ -66,84 +64,98 @@
         </div>
       </div>
     </div>
-    <div class="hint" id="hint">Scroll to hit some shots</div>
+    <div class="hint" id="hint">Scroll down to play the test</div>
   </div>
 </div>
 
-<section class="setup" id="setup"><div class="wrap">
-  <h2>Set it up once, then just hit</h2>
-  <p class="lede">You set up the reader once, the first time you open it. After that, open it and pick what to play.</p>
-  <div class="steps">
-    <div class="step"><h3>Draw two boxes</h3><p>Hit a shot in your sim, then drag a box around its carry and offline numbers. Ball speed, club speed and spin are optional extras.</p></div>
-    <div class="step"><h3>Pick a test or game</h3><p>The menu turns into a see-through panel on top of your sim. Clicks pass straight through to it.</p></div>
-    <div class="step"><h3>Hit</h3><p>Each shot is read and scored by itself. The reader learns your screen's digits from the first few shots.</p></div>
-  </div>
-  <ul class="fits">
-    <li>Drag the panel anywhere and set its size</li>
-    <li>Ctrl+Shift+M brings the menu back</li>
-    <li>Never changes your sim or its files</li>
-    <li>Works offline, results stay on your PC</li>
-  </ul>
-</div></section>
-
-<section class="modes"><div class="wrap">
-  <h2>Practice that keeps score</h2>
-  <p class="lede">These are the real panels, as they sit on top of your sim.</p>
-  <div class="row">
-    <figure><img src="img/panel-final.jpg" alt="Wedge test panel showing a final score of 95.3 and the handicap bar" width="568" height="769" loading="lazy"><figcaption><b>Tests with a final score</b><span>Combine, Wedge, Iron and Pressure tests each end with a score and an estimated handicap.</span></figcaption></figure>
-    <figure><img src="img/panel-horse.jpg" alt="H-O-R-S-E panel with two players and their letters" width="568" height="799" loading="lazy"><figcaption><b>Games with friends</b><span>Take turns on one sim. In H-O-R-S-E, beat the leader's shot or take a letter.</span></figcaption></figure>
-    <figure><img src="img/panel-nine.jpg" alt="Nine Window panel calling a low fade with driver" width="568" height="1029" loading="lazy"><figcaption><b>Called shots</b><span>Nine Window calls high, mid or low with a draw, straight or fade, and checks it from launch and spin.</span></figcaption></figure>
+<!-- PHOTO SPOT: when you have a photo of your sim with the panel running, save it as img/sim.jpg and delete this line and the one after the section.
+<section class="photo"><div class="wrap"><figure><img src="img/sim.jpg" alt="Overlay Golf running on Nathan's sim at home"><figcaption>My sim at home, part way through a Combine.</figcaption></figure></div></section>
+-->
+<section id="panel"><div class="wrap">
+  <h2>What's on the panel</h2>
+  <p>This is a Combine after seven shots. You can drag the panel anywhere, change its size and set how see-through it is.</p>
+  <div class="notes">
+    <img src="img/panel-test.jpg" alt="The Combine panel: projected score 83.9, next target 80 yards, last shot 12 feet from the pin" width="780" height="1600" loading="lazy">
+    <ul>
+      <li style="--y:12.5%"><b>Your score so far,</b> and the handicap it plays to. It's an estimate, not an official handicap.</li>
+      <li style="--y:29.5%"><b>What to hit next.</b> You get three balls at each distance, then it moves on.</li>
+      <li style="--y:46.5%"><b>The shot you just hit.</b></li>
+      <li style="--y:63%"><b>Every distance,</b> with its average score and how far each ball finished from the pin.</li>
+      <li style="--y:88%"><b>Typing a shot in.</b> You only need this if the reader misses one. Undo takes the last shot back.</li>
+    </ul>
   </div>
 </div></section>
 
-<section class="games" id="games"><div class="wrap">
-  <h2>Sixteen ways to play</h2>
-  <p class="lede">Every game has Easy, Medium and Hard levels, and you can play alone or with friends.</p>
-  <div class="grid">
-    <div class="game" style="background-image:url(img/ctp.jpg)"><div><b>Closest to the Pin</b><span>Three targets, best of three balls at each.</span></div></div>
-    <div class="game" style="background-image:url(img/drive.jpg)"><div><b>Long Drive</b><span>Longest drive that stays in play wins.</span></div></div>
-    <div class="game" style="background-image:url(img/ladder.jpg)"><div><b>Wedge Ladder</b><span>Climb from 50 to 120 yards, one rung at a time.</span></div></div>
-    <div class="game" style="background-image:url(img/under50.jpg)"><div><b>Under 50</b><span>Fifteen random yardages. Keep your total misses under the number.</span></div></div>
-    <div class="game" style="background-image:url(img/fairway.jpg)"><div><b>Fairway Finder</b><span>Only yards that finish in the fairway count.</span></div></div>
-    <div class="game" style="background-image:url(img/bag.jpg)"><div><b>Map My Bag</b><span>Your carry, spread and gaps for every club.</span></div></div>
-  </div>
-  <p class="more">Also included: H-O-R-S-E, Nine Window, Bullseye, Around the World, Speed Test, Capture the Flag, Worst Ball, Iron Ladder, Tight Group and Wedge Map.</p>
+<section id="setup"><div class="wrap">
+  <h2>Setting it up</h2>
+  <ol class="how">
+    <li>Hit a shot in your sim so its numbers are showing.</li>
+    <li>Draw a box around the carry number and another around offline. You can add ball speed, club speed and spin too.</li>
+    <li>Pick a test or game and hit. You only draw the boxes again if your sim moves its numbers.</li>
+  </ol>
+  <p>Clicks outside the panel go through to your sim, and Ctrl+Shift+M brings the menu back. Overlay Golf only looks at the screen. It never changes your sim or its files.</p>
 </div></section>
 
-<section class="founder" id="why"><div class="wrap">
+<section id="games"><div class="wrap">
+  <h2>Tests, games and practice</h2>
+  <div class="play">
+    <div>
+      <p>Eight of these have Easy, Medium and Hard levels. You can play most of them alone or take turns with friends.</p>
+      <h3>Tests</h3>
+      <dl><dt>Combine</dt><dd>60 shots, 60 to 180 yards plus driver</dd><dt>Wedge test</dt><dd>54 shots, 50 to 130 yards</dd><dt>Iron test</dt><dd>54 shots, 120 to 200 yards</dd><dt>Pressure</dt><dd>18 shots at random yardages, one ball each</dd></dl>
+      <h3>Games</h3>
+      <dl><dt>Closest to the Pin</dt><dd>Three targets, best of three balls at each</dd><dt>Long Drive</dt><dd>Longest drive that stays in play wins</dd><dt>Bullseye</dt><dd>Nine random distances, closer scores more</dd><dt>H-O-R-S-E</dt><dd>Beat the leader's shot or take a letter</dd><dt>Worst Ball</dt><dd>Two balls each time, only the worse one counts</dd><dt>Under 50</dt><dd>Keep your total miss under the limit</dd><dt>Fairway Finder</dt><dd>Only yards that finish in the fairway count</dd><dt>Around the World</dt><dd>Seven stations, 50 to 200 yards</dd><dt>Wedge Ladder</dt><dd>Climb from 50 to 120 yards</dd><dt>Iron Ladder</dt><dd>Climb from 130 to 200 yards</dd></dl>
+      <h3>Practice</h3>
+      <dl><dt>Map My Bag</dt><dd>Your carry, spread and gaps for every club</dd><dt>Wedge Map</dt><dd>Carry for each wedge at four swing lengths</dd><dt>Tight Group</dt><dd>Ten balls with one club</dd><dt>Speed Test</dt><dd>Five all-out drivers</dd><dt>Nine Window</dt><dd>High, mid or low with a draw, straight or fade, called at random</dd></dl>
+    </div>
+    <div>
+      <figure><img src="img/panel-horse.jpg" alt="H-O-R-S-E panel: Bob has the letter H" loading="lazy"><figcaption>H-O-R-S-E with two players</figcaption></figure>
+      <figure><img src="img/panel-nine.jpg" alt="Nine Window panel calling a low fade with driver" loading="lazy"><figcaption>Nine Window, calling a low fade</figcaption></figure>
+    </div>
+  </div>
+</div></section>
+
+<section class="why" id="why"><div class="wrap">
   <h2>Why I built it</h2>
-  <p>I built Overlay Golf for my own sim at home. My practice had turned into hitting ball after ball with no structure, no routine and no record of what I was working on.</p>
-  <p>The range in Uneekor VIEW is great, but it didn't track my practice the way I wanted. So I made a panel that sits on top of the sim, gives every session a plan, and keeps score of every shot.</p>
-  <p class="sign">Nathan, founder of Overlay Golf</p>
+  <p>I built this app to use on my own sim at home. I found myself just randomly hitting balls during my practice, with no real structure, routine, or way to track what I was doing.</p>
+  <p>The Uneekor VIEW range is great, but it just doesn't provide as much data as I would like. Overlay Golf is my solution to that.</p>
+  <p>Nathan</p>
 </div></section>
 
-<section class="price" id="price"><div class="wrap">
-  <h2>Try it free for 7 days</h2>
-  <p class="lede">No card needed for the trial. Every plan runs on one PC. Cancel a subscription any time and it keeps working to the end of the period you paid for.</p>
-  <div class="plans">
-    <div class="plan"><h3>Monthly</h3><b>$6.99<small> a month</small></b><p>7-day free trial</p></div>
-    <div class="plan best"><h3>Yearly</h3><b>$59.99<small> a year</small></b><p>7-day free trial, about 28% less</p></div>
-    <div class="plan"><h3>Lifetime</h3><b>$189.99<small> once</small></b><p>Founder price for the first 100 buyers</p></div>
+<section id="status"><div class="wrap">
+  <h2>Where it's at</h2>
+  <div class="state">
+    <div><h3>Not there yet</h3>
+      <ul><li>It only reads Uneekor VIEW. GSPro, E6 Connect and FSX Play are next, and I'm <a href="beta.html">looking for people to help test them</a>.</li><li>It's Windows only.</li><li>It can misread a shot now and then, mostly in the first few while it learns your screen.</li></ul></div>
+    <div><h3>Updates</h3>
+      <ul><li><b>20 December 2026, 1.24.0:</b> bigger numbers on the panel, a tidier menu, a note when a new version is out, and a setting to show the panel in recordings.</li><li><b>19 December 2026, 1.22.0:</b> first public version.</li></ul></div>
   </div>
-  <ul>
-    <li>Every test, game and future update</li>
-    <li>Unlimited players on your PC</li>
-    <li>Player Center with your history and estimated handicap</li>
-    <li>Email support from the app</li>
-  </ul>
-  <p style="margin-top:32px"><a class="btn" href="https://buy.polar.sh/polar_cl_Y1c6JwSTZtzBBvys8Dnot0xGn0Eb5hZM5uV3k3dh8ta">Start your free trial</a></p>
-  <p class="dim">You pick monthly, yearly or lifetime on the next page. Lifetime is one payment, with no trial.</p>
+</div></section>
+
+<section id="price"><div class="wrap">
+  <h2>Price</h2>
+  <p>Monthly and yearly start with 7 free days, and you don't need a card. Every plan has everything in it, including updates, and runs on one PC with as many players as you like.</p>
+  <table class="plans"><tbody>
+    <tr><th scope="row">Monthly</th><td class="amt">$6.99 <small>a month</small></td><td class="what">7 days free</td><td><a class="btn small" href="https://buy.polar.sh/polar_cl_Y1c6JwSTZtzBBvys8Dnot0xGn0Eb5hZM5uV3k3dh8ta">Try monthly</a></td></tr>
+    <tr><th scope="row">Yearly</th><td class="amt">$59.99 <small>a year</small></td><td class="what">7 days free. About 28% less than monthly</td><td><a class="btn small" href="https://buy.polar.sh/polar_cl_Y1c6JwSTZtzBBvys8Dnot0xGn0Eb5hZM5uV3k3dh8ta">Try yearly</a></td></tr>
+    <tr><th scope="row">Lifetime</th><td class="amt">$189.99 <small>once</small></td><td class="what">No trial. Price for the first 100 buyers. Doesn't expire</td><td><a class="btn small" href="https://buy.polar.sh/polar_cl_Y1c6JwSTZtzBBvys8Dnot0xGn0Eb5hZM5uV3k3dh8ta">Buy lifetime</a></td></tr>
+  </tbody></table>
+  <p class="dim">You confirm the plan on the checkout page. Cancel any time and it keeps working to the end of the period you paid for.</p>
 </div></section>
 
 <section class="faq" id="faq"><div class="wrap">
   <h2>Questions</h2>
-  <details><summary>Which sims does it work with?</summary><p>Overlay Golf is designed to work with any simulator software that shows its numbers on screen. Today it supports Uneekor VIEW, and more simulators are being added. Tell us which one you use at <a href="mailto:support@overlaygolf.com">support@overlaygolf.com</a>.</p></details>
-  <details><summary>Why not just use my sim's own range?</summary><p>Your sim's range shows you each shot. Overlay Golf gives the session a structure: tests with a score and an estimated handicap, drills and games with targets, and a history of every session in the Player Center, so you can see what's getting better.</p></details>
+  <details><summary>Did you use AI to build this?</summary><p>Yes. I'm a golfer, not a software company, and I used AI tools to build the app and this site. I use it on my own sim, and I answer the support emails.</p></details>
+  <details><summary>Which sims does it work with?</summary><p>Only Uneekor VIEW today. It should be able to read any sim that shows its numbers on screen, but each one has to be added and tested first. Tell me which one you use at <a href="mailto:support@overlaygolf.com">support@overlaygolf.com</a>.</p></details>
+  <details><summary>Why not just use my sim's own range?</summary><p>The range shows you each shot. This adds something to practise against: tests with a score, games with targets, and a history you can look back on.</p></details>
   <details><summary>What do I need?</summary><p>A Windows 10 (version 2004 or newer) or Windows 11 PC running your simulator software. Run it in borderless windowed mode rather than exclusive full screen, so the panel can show on top.</p></details>
+  <details><summary>Will Windows warn me when I install it?</summary><p>Probably. The installer isn't code signed yet, so Windows may say it protected your PC. Click More info, then Run anyway. On some Windows 11 PCs, Smart App Control blocks unsigned apps and there's no Run anyway button. Start with the free trial, so you know it installs before you pay.</p></details>
+  <details><summary>Can I record or screenshot the panel?</summary><p>Yes. Turn on Show in recordings in Settings. It's off at first because the panel normally hides itself from screen captures, so the reader never reads its own numbers.</p></details>
+  <details><summary>What happens to a lifetime licence if you stop?</summary><p>If I ever stop selling Overlay Golf, I'll release a final version that doesn't need a key, so yours keeps working.</p></details>
   <details><summary>Does it change my sim?</summary><p>No. It only looks at the screen, the same way a screenshot does. It never touches your sim, its settings or its files.</p></details>
   <details><summary>What if it reads a shot wrong?</summary><p>Press Fix on the panel and correct the numbers. The reader learns from the fix. You can also type a shot in by hand.</p></details>
   <details><summary>Yards or metres?</summary><p>Either. Pick the one your sim shows, and speeds follow in mph or km/h.</p></details>
-  <details><summary>Does it need the internet?</summary><p>Only to check your subscription every few days. It keeps working offline for up to 14 days between checks.</p></details>
+  <details><summary>Does it need the internet?</summary><p>Only to check your licence every few days and to see if there's a new version. It keeps working offline for up to 14 days between checks.</p></details>
   <details><summary>Can I move it to a new PC?</summary><p>Yes. Use Move to another PC in Settings, then enter your key on the new PC.</p></details>
   <details><summary>Is the handicap official?</summary><p>No. It's estimated from your test scores and is not an official handicap.</p></details>
   <details><summary>Where are my results kept?</summary><p>On your PC. There are no accounts, ads or tracking. See the <a href="privacy.html">privacy policy</a>.</p></details>

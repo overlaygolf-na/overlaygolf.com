@@ -15,7 +15,7 @@
     }
   }
   // The same 60 made-up shots every visit, from a seeded random: a good amateur, about a 5 handicap.
-  let seed = 7;
+  let seed = 40;
   const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
   const gauss = () => Math.sqrt(-2 * Math.log(rnd() || 1e-9)) * Math.cos(2 * Math.PI * rnd());
   const targetAt = i => TARGETS[Math.floor(i / 3) % TARGETS.length];
@@ -32,7 +32,7 @@
 
   const $ = id => document.getElementById(id);
   const beats = [...document.querySelectorAll('.beat')];
-  const story = $('story'), box = $('panelbox'), header = $('top'), hint = $('hint');
+  const story = $('story'), box = $('panelbox'), hint = $('hint');
   const still = matchMedia('(prefers-reduced-motion: reduce)');
   let shown = -1, beatOn = -1;
 
@@ -43,7 +43,6 @@
     shown = n;
     const done = n >= TOTAL, sc = n ? Math.round(pts.slice(0, n).reduce((a, b) => a + b, 0) / n * 10) / 10 : null;
     $('o-shot').textContent = done ? 'Final' : `Shot ${n + 1} of ${TOTAL}`;
-    $('o-proj').textContent = sc === null ? 'Ready' : (done ? 'Score ' : 'Projected ') + sc.toFixed(1);
     $('o-prog').style.width = (n / TOTAL * 100) + '%';
     $('o-sclabel').textContent = done ? 'Final score' : 'Projected score';
     $('o-score').textContent = sc === null ? '–' : sc.toFixed(1);
@@ -82,13 +81,13 @@
     box.style.marginBottom = (k - 1) * r.height + 'px';
   }
   function onScroll() {
-    header.classList.toggle('solid', scrollY > story.offsetHeight - innerHeight - 10);
     if (still.matches) { draw(TOTAL); beat(0); return; }
-    const p = Math.max(0, Math.min(1, -story.getBoundingClientRect().top / (story.offsetHeight - innerHeight)));
+    const p = Math.max(0, Math.min(1, (61 - story.getBoundingClientRect().top) / (story.offsetHeight - innerHeight)));
     const n = Math.round(Math.max(0, Math.min(1, (p - 0.06) / 0.86)) * TOTAL);
     draw(n); beat(n === 0 ? 0 : n < 16 ? 1 : n < 41 ? 2 : 3);
     hint.style.opacity = n ? 0 : 1;
   }
+  story.classList.add('live');
   draw(0); fit(); onScroll();
   document.fonts?.ready.then(fit);
   addEventListener('scroll', onScroll, { passive: true });

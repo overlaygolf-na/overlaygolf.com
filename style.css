@@ -35,55 +35,16 @@ header.top nav a:not(.btn){color:var(--ink);text-decoration:none;font-size:15px}
 .btn:hover{background:#0e5a30}
 .btn.small{padding:7px 14px;font-size:15px}
 
-/* ---------- the demo: the panel plays a Combine as you scroll ---------- */
-.story{position:relative}.story.live{height:330vh} /* story.js adds live; without it the demo is a normal-height section */
-.stage{position:sticky;top:61px;height:calc(100vh - 61px);height:calc(100svh - 61px);overflow:hidden;background:var(--mat);display:grid;grid-template-columns:minmax(0,1fr) 380px;align-items:center;gap:64px;padding:24px max(24px,calc((100vw - 1032px)/2))}
-.beats{position:relative;min-height:430px}
-.beat{position:absolute;inset:0 0 auto;opacity:0;visibility:hidden;transition:opacity .2s}
-.beat.on{opacity:1;visibility:visible}
-.beat p{font-size:19px}
-.beat .cta{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin:26px 0 22px}
-.beat small{display:block;color:var(--soft);font-size:15px;max-width:56ch}
-.hint{position:absolute;left:max(24px,calc((100vw - 1032px)/2));bottom:20px;font-size:14px;color:var(--soft);transition:opacity .3s}
+/* ---------- the top: a real recording of the panel on my sim ---------- */
+.hero{padding:56px 0 64px}
+.hero .lead{display:grid;grid-template-columns:1fr 1fr;gap:16px 56px;align-items:start;margin-bottom:36px}
+.hero h1{margin:0}
+.hero .lead p{font-size:19px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin:22px 0 18px}
+.hero small{display:block;color:var(--soft);font-size:15px;max-width:56ch}
+.sim video{display:block;width:100%;height:auto;border-radius:8px;background:var(--app)}
 
 /* the panel, drawn like the app's */
-.panelbox{justify-self:end;align-self:start;width:380px;transform-origin:top right}
-.ov{font:14px/1.4 Inter,sans-serif;color:#fff;font-variant-numeric:tabular-nums}
-.ov .bar{display:flex;gap:6px;align-items:center;padding:6px;margin-bottom:8px;border-radius:10px;background:var(--app)}
-.ov .bar b{font:600 14px var(--head);text-transform:uppercase;padding:5px 10px;border-radius:6px;background:#34373c}
-.ov .bar span{font-size:12px;color:var(--app-dim);margin-left:4px}
-.ov .card0{background:var(--app);border-radius:12px;overflow:hidden}
-.ov .card0>*{border-top:1px solid var(--app-line)}.ov .card0>:first-child{border-top:0}.ov .card0>.aim{border-top:0}
-.ov .hd{padding:12px 16px}
-.ov .hd b{display:block;font:700 24px/1 var(--head);text-transform:uppercase}
-.ov .hd span{display:block;font-weight:500;margin-top:6px;color:#ffffffcc}
-.ov .prog{height:3px;background:#ffffff22;margin-top:10px}.ov .prog i{display:block;height:100%;width:0;background:var(--app-green)}
-.ov .sc{padding:10px 16px 6px}
-.ov .sc .top{display:flex;justify-content:space-between;font:600 12px var(--head);color:var(--app-dim)}
-.ov .sc .big{display:flex;justify-content:space-between;align-items:baseline}
-.ov .sc .big b,.ov .sc .big strong{font:700 40px/1 var(--head)}.ov .sc .big strong{color:var(--app-green)}
-.ov .hbar{position:relative;height:10px;margin:12px 0 4px;border-radius:2px;background:#ffffff1f}
-.ov .hbar i{position:absolute;inset:0 auto 0 0;width:0;border-radius:2px;background:var(--app-green)}
-.ov .hbar u{position:absolute;top:-4px;width:4px;height:18px;margin-left:-2px;border-radius:2px;background:#fff;left:0;transition:left .25s}
-.ov .ticks{position:relative;height:16px;font:600 12px var(--head);color:var(--app-dim)}.ov .ticks span{position:absolute;transform:translateX(-50%)}.ov .ticks span:first-child{transform:none}
-.ov .note{font-size:12px;color:var(--app-dim);min-height:17px}
-.ov .aim{text-align:center;padding:4px 16px 12px}
-.ov .aim .t{font:600 15px var(--head);color:var(--app-dim)}
-.ov .aim .n{font:700 62px/1.05 var(--head)}.ov .aim .n small{font:600 20px var(--head);color:var(--app-dim);margin-left:6px}
-.ov .aim p{margin:4px 0 0;color:#b8bec7}
-.ov .last{padding:10px 16px}
-.ov .last.new{animation:land .7s ease-out}
-@keyframes land{from{background:#1f6b3f}to{background:var(--app)}}
-.ov .last .top{display:flex;justify-content:space-between;font:600 15px var(--head);color:var(--app-dim)}
-.ov .last .top span{font:500 14px Inter}
-.ov .cells{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;margin-top:4px}
-.ov .cells span{display:block;font:600 12px var(--head);color:var(--app-dim)}
-.ov .cells b{display:block;font:600 32px/1.15 var(--head)}.ov .cells small{color:var(--app-dim);font-size:12px}
-.ov table{width:100%;border-collapse:collapse;font-size:12px;font-weight:500}
-.ov th{font:600 12px var(--head);color:var(--app-dim);text-align:right;padding:6px 16px 3px}.ov th:first-child,.ov td:first-child{text-align:left}
-.ov td{padding:3px 16px;text-align:right;border-top:1px solid #ffffff0f}
-.ov td:last-child{color:var(--app-dim)}
-.ov tr.now td{background:#11311f}
 
 /* ---------- sections ---------- */
 section{padding:72px 0}
@@ -133,12 +94,8 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 22px;margin-bottom:14px}footer a{
 @media (max-width:860px){
   header.top nav a:not(.btn){display:none}
   h2{font-size:28px}
-  .stage{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);align-items:start;gap:16px;padding:20px 20px 12px}
-  .beats{display:grid;min-height:0}.beat{position:relative;grid-area:1/1}.beat .cta a:not(.btn){display:none}
-  .beat h1{font-size:30px}.beat p{font-size:16px;margin-bottom:0}
-  .beat .cta{margin:14px 0 12px}.beat small{font-size:14px}
-  .panelbox{justify-self:center;transform-origin:top center;margin-left:-100px;margin-right:-100px}
-  .ov table,.ov .note,.hint{display:none}
+  .hero{padding:32px 0 44px}.hero .lead{grid-template-columns:1fr;margin-bottom:24px}.hero h1{font-size:30px}.hero .lead p{font-size:16px}.hero .cta a:not(.btn){display:none}
+  .sim{margin:0 -24px}.sim video{border-radius:0}.sim figcaption{padding:0 24px}
   section{padding:48px 0}section+section .wrap{padding-top:40px;margin-top:-40px}
   section+section .wrap{margin-left:24px;margin-right:24px;padding-left:0;padding-right:0}
   .notes{grid-template-columns:1fr;gap:24px}.notes img{width:100%;max-width:400px}
@@ -149,9 +106,4 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 22px;margin-bottom:14px}footer a{
   .plans th,.plans td,.plans tr:last-child>*{border:0;padding:2px 0}.plans td:last-child{grid-column:1/-1;text-align:left;padding-top:10px}
   .plans .amt{text-align:right}.plans .what{grid-column:1/-1;color:var(--soft)}
 }
-@media (max-width:860px) and (max-height:740px){.ov .bar,.ov .sc{display:none}}
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .story.live{height:auto}.stage{position:relative;top:0;height:auto;min-height:calc(100vh - 61px)}
-  .beat,.ov .hbar u,.hint{transition:none}.ov .last.new{animation:none}
-}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

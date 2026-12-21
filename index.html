@@ -21,52 +21,20 @@
 </div></header>
 
 <main>
-<!-- Scroll position picks how many shots of a Combine the panel has played. -->
-<div class="story" id="story">
-  <div class="stage">
-    <div class="beats" aria-live="polite">
-      <div class="beat on">
-        <h1>I got tired of just hitting balls on my sim, so I built this.</h1>
-        <p>Overlay Golf is a Windows app that sits on top of your golf sim. It reads each shot off the screen and scores it, so you can run a real practice test or play a game with friends.</p>
-        <div class="cta"><a class="btn" href="#price">Try it free for 7 days</a><a href="#games">See the tests and games</a></div>
-        <small><b>Works with Uneekor VIEW today.</b> Other sims aren't supported yet. Windows 10 and 11, yards or metres.</small>
-      </div>
-      <div class="beat">
-        <h2>It reads the shot off your screen</h2>
-        <p>Carry and offline come straight from your sim's own numbers once the ball lands, so you don't type anything in. If it reads one wrong, press Fix and correct it.</p>
-      </div>
-      <div class="beat">
-        <h2>Each shot gets a score out of 100</h2>
-        <p>The closer it finishes to the pin, the higher the score. Every distance keeps its own average, so you can see which ones cost you.</p>
-      </div>
-      <div class="beat">
-        <h2>A Combine takes 60 shots</h2>
-        <p>They run from 60 to 180 yards, plus driver. At the end you get a score and an estimate of the handicap it plays to. It's saved, so you can try to beat it next time.</p>
-      </div>
+<section class="hero"><div class="wrap">
+  <div class="lead">
+    <h1>I got tired of just hitting balls on my sim, so I built this.</h1>
+    <div>
+      <p>Overlay Golf is a Windows app that sits on top of your golf sim. It reads each shot off the screen and scores it, so you can run a real practice test or play a game with friends.</p>
+      <div class="cta"><a class="btn" href="#price">Try it free for 7 days</a><a href="#games">See the tests and games</a></div>
+      <small><b>Works with Uneekor VIEW today.</b> Other sims aren't supported yet. Windows 10 and 11, yards or metres.</small>
     </div>
-
-    <div class="panelbox" id="panelbox" aria-hidden="true">
-      <div class="ov">
-        <div class="bar"><b>Menu</b><b>Move</b><span>Watching your sim for the next shot.</span></div>
-        <div class="card0">
-          <div class="hd"><b>Combine</b><span id="o-shot">Shot 1 of 60</span><div class="prog"><i id="o-prog"></i></div></div>
-          <div class="sc">
-            <div class="top"><span id="o-sclabel">Projected score</span><span>Est. handicap</span></div>
-            <div class="big"><b id="o-score">–</b><strong id="o-hcp">–</strong></div>
-            <div class="hbar"><i id="o-fill"></i><u id="o-mark"></u></div>
-            <div class="ticks"><span style="left:0">HCP</span><span style="left:39%">36</span><span style="left:51%">18</span><span style="left:59%">12</span><span style="left:70%">5</span><span style="left:79%">0</span><span style="left:88%">+5</span><span style="left:94%">Pro</span></div>
-            <div class="note" id="o-note"></div>
-          </div>
-          <div class="aim"><div class="t" id="o-ball">Ball 1 of 3</div><div class="n" id="o-target">60<small>yds</small></div><p id="o-ctx">Scored on feet from the pin</p></div>
-          <div class="last" id="o-last"><div class="top">Last shot <span id="o-lt">–</span></div>
-            <div class="cells"><div><span id="o-c1l">From pin</span><b id="o-c1">–</b><small id="o-c1u">ft</small></div><div><span>Carry</span><b id="o-c2">–</b><small>yds</small></div><div><span>Offline</span><b id="o-c3">–</b><small>yds</small></div><div><span>Score</span><b id="o-c4">–</b><small>pts</small></div></div></div>
-          <table><thead><tr><th>Target</th><th>Score</th><th>Avg</th><th>Shots, ft</th></tr></thead><tbody id="o-rows"></tbody></table>
-        </div>
-      </div>
-    </div>
-    <div class="hint" id="hint">Scroll down to play the test</div>
   </div>
-</div>
+  <figure class="sim">
+    <video autoplay muted loop playsinline preload="auto" poster="img/sim-poster.jpg" width="1360" height="864" aria-label="Two shots in a Combine on Uneekor VIEW, with the Overlay Golf panel scoring each one"><source src="img/sim-loop.mp4" type="video/mp4"></video>
+    <figcaption>A Combine on my sim at home. After each shot, the panel on the left reads carry and offline from VIEW's numbers and scores it.</figcaption>
+  </figure>
+</div></section>
 
 <!-- PHOTO SPOT: when you have a photo of your sim with the panel running, save it as img/sim.jpg and delete this line and the one after the section.
 <section class="photo"><div class="wrap"><figure><img src="img/sim.jpg" alt="Overlay Golf running on Nathan's sim at home"><figcaption>My sim at home, part way through a Combine.</figcaption></figure></div></section>
@@ -128,7 +96,7 @@
     <div><h3>Not there yet</h3>
       <ul><li>It only reads Uneekor VIEW. GSPro, E6 Connect and FSX Play are next, and I'm <a href="beta.html">looking for people to help test them</a>.</li><li>It's Windows only.</li><li>It can misread a shot now and then, mostly in the first few while it learns your screen.</li></ul></div>
     <div><h3>Updates</h3>
-      <ul><li><b>20 December 2026, 1.24.0:</b> bigger numbers on the panel, a tidier menu, a note when a new version is out, and a setting to show the panel in recordings.</li><li><b>19 December 2026, 1.22.0:</b> first public version.</li></ul></div>
+      <ul><li><b>20 December 2026, 1.24.1:</b> bigger numbers on the panel, a tidier menu, a note when a new version is out, and a setting to show the panel in recordings.</li><li><b>19 December 2026, 1.22.0:</b> first public version.</li></ul></div>
   </div>
 </div></section>
 
@@ -168,6 +136,9 @@
   <p>© 2026 Overlay Golf</p>
 </div></footer>
 
-<script src="story.js"></script>
+<script>
+// Someone who asked for less motion gets the still picture and a play button instead of a moving loop.
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) { const v = document.querySelector('.sim video'); v.removeAttribute('autoplay'); v.pause(); v.controls = true; }
+</script>
 </body>
 </html>
